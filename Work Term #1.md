@@ -1,8 +1,11 @@
 # Work Term 1
 
 **Time**：Fall 2026  
+
 **Status**：In Progress……  
+
 **Role**：Data collection and processing
+
 
 ## Description
 
