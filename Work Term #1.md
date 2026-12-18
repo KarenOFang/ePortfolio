@@ -1,4 +1,4 @@
-# Work term 1
+# Work Term 1
 
 **Time**：Fall 2026  
 **Status**：In Progress……  
