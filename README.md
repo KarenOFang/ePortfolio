@@ -7,7 +7,7 @@ Hi, I am Karen Fang, an international student studying Co-op Mathematics in Univ
 
 
 ## Work Term Records
-[Work Term 1](./Work1.md)
+[Work Term #1](./entry1.md)
 
 
 ## Contact
