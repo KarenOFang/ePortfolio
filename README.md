@@ -7,7 +7,7 @@ Hi, I am Karen Fang, an international student studying Co-op Mathematics in Univ
 
 
 ## Work Term Records
-[Work Term #1](./Work%20term%20%231.md)
+[Work Term #1](https://karenofang.github.io/ePortfolio/Work%20term%20%231.md)
 
 
 ## Contact
