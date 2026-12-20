@@ -18,46 +18,43 @@ This was my first time in a laboratory, so nearly everything was new. I adapted 
 ## Outcome
 
 The project is currently in progress. I completed reading and organizing literature on brain structure–function coupling, prepared the data collection and processing scripts, and completed logic testing on simulated data. I also conducted a pilot study, which clarified the data collection workflow. On the background research side, I collected information on chronic insomnia and delivered a shared presentation, and independently produced a document introducing mediation model principles and relevant literature. These outputs supported the team's topic selection, literature foundation, and subsequent data processing. My supervisor gave positive feedback on my literature summary and script preparation. The scripts are now ready for real data to enter end-to-end testing once sufficient samples are collected.
-
 ## Visual Examples
 
-### 1. Functional Connectivity (FC) Preprocessing Outputs (Subject 1, Pre- vs. Post-operative)
+### 1. Functional Connectivity (FC) Preprocessing Outputs (Subject 1 Case Study)
 
-![Full 400x400 FC](<Results of FC preprocessing/Subject1_Pre_400x400.jpg>)
-*Figure 1: Full 400×400 functional connectivity matrix for Subject 1 (pre-operative).*
+The examples below illustrate the end-to-end preprocessing and summarization pipeline for Subject 1: full 400×400 FC matrix, reduced 7×7 network matrix, derived radar chart, and pre/post comparison.
 
-![Reduced 7x7 FC](<Results of FC preprocessing/01_1Before_FC_7x7_tri.jpg>)
-*Figure 2: Reduced 7×7 network-level FC matrix derived from the full 400×400 data.*
+**Step 1: Full 400×400 FC matrix (Pre-operative)**
+![Subject 1 Pre-op 400x400 FC](<Fall 2026-Outcomes/Results of FC preprocessing/Subject1_Pre_400x400.jpg>)
+*Figure 1: Full 400×400 functional connectivity matrix for Subject 1 before surgery.*
 
-![Derived radar chart](<Results of FC preprocessing/01_FC_雷达图_7默认网络.jpg>)
-*Figure 3: Example radar chart derived from the 7×7 FC matrix (default mode network).*
+**Step 2: Reduced 7×7 network matrix**
+![Subject 1 Reduced 7x7 FC](<Fall 2026-Outcomes/Results of FC preprocessing/01_1Before_FC_7x7_tri.jpg>)
+*Figure 2: Reduced 7×7 network-level functional connectivity matrix derived from the full 400×400 data.*
 
-![Post-operative 7x7 FC](<Results of FC preprocessing/01_2After_FC_7x7_tri.jpg>)
-*Figure 4: Post-operative 7×7 network-level FC matrix.*
+**Step 3: Derived radar chart (example: Default Mode Network)**
+![Subject 1 Radar Chart](<Fall 2026-Outcomes/Results of FC preprocessing/01_FC_雷达图_7默认网络.jpg>)
+*Figure 3: Example radar chart derived from the 7×7 reduced FC matrix.*
 
-![Pre vs. post difference](<Results of FC preprocessing/01_diffr_FC_7x7_tri.jpg>)
+**Step 4: Pre- vs. Post-operative comparison**
+![Subject 1 Post-op 7x7 FC](<Fall 2026-Outcomes/Results of FC preprocessing/01_2After_FC_7x7_tri.jpg>)
+*Figure 4: Reduced 7×7 FC matrix after surgery.*
+
+![Subject 1 Pre vs Post Difference](<Fall 2026-Outcomes/Results of FC preprocessing/01_diffr_FC_7x7_tri.jpg>)
 *Figure 5: Difference matrix comparing pre- and post-operative 7×7 FC.*
 
-**Summary tables:**
-- [Pre-operative summary table (CSV)](<Results of FC preprocessing/01_1Before_fMRI_Table.csv>)
-- [Post-operative summary table (XLSX)](<Results of FC preprocessing/01_2After_fMRI_Table.xlsx>)
+**Preprocessing summary tables:**
+- [Pre-operative summary table (CSV)](<Fall 2026-Outcomes/Results of FC preprocessing/01_1Before_fMRI_Table.csv>)
+- [Post-operative summary table (XLSX)](<Fall 2026-Outcomes/Results of FC preprocessing/01_2After_fMRI_Table.xlsx>)
 
-*Note: Due to laboratory confidentiality, identifying information has been removed. Outputs illustrate preprocessing and summarization logic.*
 
 ### 2. Literature Synthesis: Mediation Models
 
-![Mediation Model Introduction preview](mediation-intro.png)
-*Figure 6: Preview of the independently produced Mediation Model Introduction document.*
-
-[Open Mediation Model Introduction (HTML)](Mediation-Model_intro.html)
-
-![Literature Collection preview](literature-collection.png)
-*Figure 7: Preview of the organized literature collection on mediation models.*
-
-[Open Literature Collection (DOCX)](<Literature collection on mediation models.docx>)
-
-*Note: These documents summarize background literature and computational procedures for mediation models.*
-
+- [Mediation Model Introduction (HTML)](<Fall 2026-Outcomes/Mediation-Model_intro.html>)
+- Independently produced document explaining the computational procedure and interpreting relevant literature.
+  
+- [Literature Collection on Mediation Models (DOCX)](<Fall 2026-Outcomes/Literature collection on mediation models.docx>)
+- Organized background literature supporting team topic selection and model design.
 
 
 ## Reflection
