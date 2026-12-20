@@ -25,28 +25,38 @@ The project is currently in progress. I completed reading and organizing literat
 The examples below illustrate the end-to-end preprocessing and summarization pipeline for Subject 1: full 400×400 FC matrix, reduced 7×7 network matrix, derived radar chart, and pre/post comparison.
 
 **Step 1: Full 400×400 FC matrix (Pre-operative)**
+
 ![Subject 1 Pre-op 400x400 FC](<Fall 2026-Outcomes/Results of FC preprocessing/Subject1_Pre_400x400.jpg>)
+
 *Figure 1: Full 400×400 functional connectivity matrix for Subject 1 before surgery.*
 
 **Step 2: Reduced 7×7 network matrix**
+
 ![Subject 1 Reduced 7x7 FC](<Fall 2026-Outcomes/Results of FC preprocessing/01_1Before_FC_7x7_tri.jpg>)
+
 *Figure 2: Reduced 7×7 network-level functional connectivity matrix derived from the full 400×400 data.*
 
 **Step 3: Derived radar chart (example: Default Mode Network)**
+
 ![Subject 1 Radar Chart](<Fall 2026-Outcomes/Results of FC preprocessing/01_FC_雷达图_7默认网络.jpg>)
+
 *Figure 3: Example radar chart derived from the 7×7 reduced FC matrix.*
 
 **Step 4: Pre- vs. Post-operative comparison**
+
 ![Subject 1 Post-op 7x7 FC](<Fall 2026-Outcomes/Results of FC preprocessing/01_2After_FC_7x7_tri.jpg>)
+
 *Figure 4: Reduced 7×7 FC matrix after surgery.*
 
 ![Subject 1 Pre vs Post Difference](<Fall 2026-Outcomes/Results of FC preprocessing/01_diffr_FC_7x7_tri.jpg>)
+
 *Figure 5: Difference matrix comparing pre- and post-operative 7×7 FC.*
 
 **Preprocessing summary tables:**
+
 - [Pre-operative summary table (CSV)](<Fall 2026-Outcomes/Results of FC preprocessing/01_1Before_fMRI_Table.csv>)
 - [Post-operative summary table (XLSX)](<Fall 2026-Outcomes/Results of FC preprocessing/01_2After_fMRI_Table.xlsx>)
-
+  
 
 ### 2. Literature Synthesis: Mediation Models
 
